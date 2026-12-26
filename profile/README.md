@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h3 align="center">AI-friendly B2B foreign-trade website templates for Cloudflare Workers</h3>
+<h3 align="center">AI-friendly B2B export website templates for Cloudflare Workers</h3>
 <p align="center">面向外贸 B2B 的 AI 友好建站模板，运行在 Cloudflare Workers 上。</p>
 
 <p align="center">
